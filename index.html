@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Додавання кола</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="btn2">Додати коло</button>
+    <div id="task2"></div> 
+    <script>
+        let button2 = document.querySelector('#btn2');
+        let tsk2 = document.querySelector('#task2'); 
+        button2.addEventListener('click', addCircle);
+
+        function addCircle() {
+            let newCircle = document.createElement('div');
+            newCircle.classList.add('circle'); 
+            tsk2.appendChild(newCircle); 
+        }
+    </script>
+</body>
+</html>
